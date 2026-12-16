@@ -71,11 +71,6 @@ hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
 
 [[files]]
-file = "mods/connectionpacketfixer.pw.toml"
-hash = "a0c6c0e3d275bc40a7f9cda68ceb1840db79d092e64488bef2d097b67686d2a6"
-metafile = true
-
-[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
