@@ -1,0 +1,13 @@
+name = "Create: Warnautics CE"
+filename = "Create_Warnautics-1.2.2+mc.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DGGjWeEB/versions/NBOYMmcK/Create_Warnautics-1.2.2%2Bmc.1.21.1.jar"
+hash-format = "sha512"
+hash = "3ddfc78d36786d82b1b3b39fa9218e3837c1bdd95490efdede0b9e0a58b8bc5573b94b85e5cc99b3e07ed2783eebe43c4ad5197654fcfaba608fe2e5d260275c"
+
+[update]
+[update.modrinth]
+mod-id = "DGGjWeEB"
+version = "NBOYMmcK"

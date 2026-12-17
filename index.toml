@@ -61,6 +61,21 @@ hash = "cc2e6dda94a7a6f5487843cafe569d8044bf9482cbf03f062cf4595f1fb05281"
 metafile = true
 
 [[files]]
+file = "mods/cbc-enchanced-shells-create-big-cannons.pw.toml"
+hash = "075272eef2d05ce081d743b1d6e209e7c5cd0c83b32df49bf47ff620531ca4f6"
+metafile = true
+
+[[files]]
+file = "mods/cc-cbc.pw.toml"
+hash = "df32f867e04ce60dfd13d2c5af9d90b58daccfce7b4c94e5dba2f4666ba38a89"
+metafile = true
+
+[[files]]
+file = "mods/cc-my-peripheral-extender.pw.toml"
+hash = "c70335e2eb283008b8634b798ecfbf01eb12977b5a721dd8ee21068a7d6f706c"
+metafile = true
+
+[[files]]
 file = "mods/cc-sable.pw.toml"
 hash = "253a414e73f57c890ae5e03f49517191267b1bef0a89252ae1221748cd0de4f9"
 metafile = true
@@ -146,6 +161,11 @@ hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
 metafile = true
 
 [[files]]
+file = "mods/create-ballast.pw.toml"
+hash = "a1676d6720ff8a2427aa52eda47d2a51ae5aaaf77ac8b0635978999d0634ec75"
+metafile = true
+
+[[files]]
 file = "mods/create-big-cannons-advanced-technologies.pw.toml"
 hash = "2de7339944ca4d988001c6cf30e9bf793cce8e18b6519fa3209afa8fb6ee3f94"
 metafile = true
@@ -206,6 +226,16 @@ hash = "6e064a3988937e06dfa307c8c395c73461819f9135197bc30563c6f13d1f1da4"
 metafile = true
 
 [[files]]
+file = "mods/create-pipes-n-physics.pw.toml"
+hash = "74110b1862fc88078a4a7fec78ec89df782c77fd57cb0b884d5b8846983b2c8e"
+metafile = true
+
+[[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
+metafile = true
+
+[[files]]
 file = "mods/create-radars.pw.toml"
 hash = "6b4dec337714fc0a642b808627c7d67f183ed48c47229fa7381026d68b78607e"
 metafile = true
@@ -223,6 +253,16 @@ metafile = true
 [[files]]
 file = "mods/create-tweaked-controllers.pw.toml"
 hash = "2c72104b4cf249d4f096f673293a41c199d611dc9b99a9055d463fa5cd90c7cd"
+metafile = true
+
+[[files]]
+file = "mods/create-warnautics-ce.pw.toml"
+hash = "d15fd4ff73c180669e53e629ec992b20c15025c492185e551fb9c3e2382e3ce8"
+metafile = true
+
+[[files]]
+file = "mods/create-waxed-up.pw.toml"
+hash = "23a4c5642404750673c48dd2683ea2b8e89eec30e4580a6632734a25a0ab7d91"
 metafile = true
 
 [[files]]
@@ -573,6 +613,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "9f55b85749f88c4bc8ea21405812b015278ab61407226b508af63cfeaa026316"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-item-actions.pw.toml"
+hash = "d94617abe87bf1d1bdc9638a5ca0e77320f226ff8900baaa40ce97ef40d118ac"
 metafile = true
 
 [[files]]
