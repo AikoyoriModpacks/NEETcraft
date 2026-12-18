@@ -1,0 +1,13 @@
+name = "emiautocrafting"
+filename = "emiautocrafting-neoforge-1.0.6.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/U8403aUi/versions/qfk99vLo/emiautocrafting-neoforge-1.0.6.jar"
+hash-format = "sha512"
+hash = "d664e55a5f15e71b2e0e9f93f951e82c9cd1c8de0908ddfaacbdd91259237594d01d8fa7ff91e34dd7e73db34106194c7201ca551db6f170cce62cd67307713c"
+
+[update]
+[update.modrinth]
+mod-id = "U8403aUi"
+version = "qfk99vLo"
