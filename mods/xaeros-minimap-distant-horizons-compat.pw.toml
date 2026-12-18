@@ -1,0 +1,13 @@
+name = "Xaero's Minimap Distant Horizons Compat"
+filename = "horizonmaps-neoforge-1.21.1-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8uj3nhlZ/versions/kNtSYogO/horizonmaps-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "9248eb8564c6ad4d7bd6fc55e4b47090d06c6aaa0d8e42529eb1b68e1d9b3894b01c62ebb56e4529294e727c45ea5f704ca0a35f45e65a71f221dc3ea14fce50"
+
+[update]
+[update.modrinth]
+mod-id = "8uj3nhlZ"
+version = "kNtSYogO"
