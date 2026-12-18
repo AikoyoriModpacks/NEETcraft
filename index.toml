@@ -696,11 +696,6 @@ hash = "055283aa7790b335df36917fd72eb9f35f4d5cbe3a1e66d53efba4fe79ec1266"
 metafile = true
 
 [[files]]
-file = "mods/turbo-for-distant-horizons.pw.toml"
-hash = "968ece7f86100abbdfb32730f5f2efc935818a0d4c964a4008e6f8de4ccc7790"
-metafile = true
-
-[[files]]
 file = "mods/tweakerge.pw.toml"
 hash = "ec4891718b8bc3255122af0e6e4c8268fa249e17855477f6cba474e152e41ef1"
 metafile = true
