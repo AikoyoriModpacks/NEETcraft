@@ -426,6 +426,11 @@ hash = "ce375f0e149c899492b2c577aec39876a4c363d1d504871dc5e0f60f9492b8c6"
 metafile = true
 
 [[files]]
+file = "mods/extradelight.pw.toml"
+hash = "9251d8670f978daa8599572970fdae6ba3eebbd9b1f16d7b2febb28867cb627a"
+metafile = true
+
+[[files]]
 file = "mods/extreme_sound_muffler.pw.toml"
 hash = "53a1ca8544075151a5b35b47ba7871830c2c71828c5ca6211ced04396ea51d3b"
 metafile = true
