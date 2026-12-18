@@ -1,13 +1,13 @@
 name = "Effortless Structure"
-filename = "effortless-1.21.1-4.1.1.jar"
+filename = "effortless-1.21.1-4.2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/EF68hjiy/versions/8XnDFStU/effortless-1.21.1-4.1.1.jar"
+url = "https://cdn.modrinth.com/data/EF68hjiy/versions/kVSr6VTA/effortless-1.21.1-4.2.0.jar"
 hash-format = "sha512"
-hash = "68e331b8e4aff55a5ffef2ebcb9f4c8aeffe5ee971eb6cc65c853cd1aaec4d4b2650a3dccd9d9b2677ab4c1ef947a07acf0e8cc65b31b3ebc295c44894605fd8"
+hash = "642701f514c6a79a664334480bdeeff6f97ae2321d1b780b47b22197574187935628196d212ae2b6d3a2f9388a7487770ce9021be391bda8a2d38ff6cb000013"
 
 [update]
 [update.modrinth]
 mod-id = "EF68hjiy"
-version = "8XnDFStU"
+version = "kVSr6VTA"
