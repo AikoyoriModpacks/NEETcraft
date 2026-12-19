@@ -56,8 +56,18 @@ hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
 
 [[files]]
+file = "mods/barbeques-delight-forge.pw.toml"
+hash = "1b8eb6843f324324f30e7d135e25ab89939e93ddd91421282fb6f0f358ec50c1"
+metafile = true
+
+[[files]]
 file = "mods/better-ping-display.pw.toml"
 hash = "cc2e6dda94a7a6f5487843cafe569d8044bf9482cbf03f062cf4595f1fb05281"
+metafile = true
+
+[[files]]
+file = "mods/butchercraft.pw.toml"
+hash = "949dec8eacc2ee6bcd9f00cc2cfbfe79c2042168a4f6f94aa657b06f247b2dc8"
 metafile = true
 
 [[files]]
@@ -326,6 +336,16 @@ hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
+file = "mods/cuisine-delight.pw.toml"
+hash = "ba5123ee58be4e6a06854aa4c0932291c8c5de0aac6ce1f3518d008548d29626"
+metafile = true
+
+[[files]]
+file = "mods/cultural-delights.pw.toml"
+hash = "955992554ebec576235798f82bf53ff8155fea7cce2d18a763d4f5ef78ab9db1"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
@@ -356,8 +376,18 @@ hash = "1aaf1fcf9665668c8ce00adc359384fc4d8c0a45be5fe95efc0a30d15a667497"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
+metafile = true
+
+[[files]]
 file = "mods/disconnect-packet-fix.pw.toml"
 hash = "a1a3d0ee9d63e183124e37abb009ad398064ff8268a68b40f836579774893f89"
+metafile = true
+
+[[files]]
+file = "mods/dungeons_delight.pw.toml"
+hash = "1e66f33eb30a1dc5530b2f25391bdcae4aba9d0f9d5e42e187cfe81221fcee91"
 metafile = true
 
 [[files]]
@@ -461,6 +491,16 @@ hash = "184c6768f11e0c33c22c104397ad559c5b9337c709d1d05c8e9c93891dcddaee"
 metafile = true
 
 [[files]]
+file = "mods/frights-delight.pw.toml"
+hash = "496e804b2b894db615dafda5c654a33d49f71314ff119ea3562424e0be1b91aa"
+metafile = true
+
+[[files]]
+file = "mods/fruits-delight.pw.toml"
+hash = "c293050bd81b54250029d6226b041dea3c218a19bde32e9b8b6bccd5b00b95d1"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "f9514d8d7af0bb2f2e9132617c75f1145dda3f6ee4e839becc95ca4dea0b9e19"
 metafile = true
@@ -471,6 +511,16 @@ hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
+file = "mods/gensokyo-delight-youkais-feasts.pw.toml"
+hash = "eda3085bda17e1b576870ece129f2e4b35f79aa640449296216d10f12c9d7618"
+metafile = true
+
+[[files]]
 file = "mods/glass-remastered.pw.toml"
 hash = "728e3bdea96b8dc5cbcb6aa3fc02de66965c11169d379cfa4faf816a35fd8d0a"
 metafile = true
@@ -478,6 +528,11 @@ metafile = true
 [[files]]
 file = "mods/guideme.pw.toml"
 hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "7a0c766563884c8ff6f340c7392fd1b11ee51f4394036b481650a852660ccb46"
 metafile = true
 
 [[files]]
@@ -543,6 +598,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "a09eb54213f40143d6620fdbac4268c6b03d0863f5a6b7e2d794dc52e86de9f8"
+metafile = true
+
+[[files]]
+file = "mods/mielons-the-sift.pw.toml"
+hash = "1875a28f3eacac18546973d081e0ce0c0e6ce20cb81f75744916aa793ccd0d9e"
 metafile = true
 
 [[files]]
@@ -646,6 +706,11 @@ hash = "15606a3d97ced1803b6aa5e48d247a44e608d7a5352c405df343823f47f40fd7"
 metafile = true
 
 [[files]]
+file = "mods/ramadan-delight.pw.toml"
+hash = "7fa962c3eeb39b809be04b7d0185e8b92ee66423fad3da4abb83e7c688602dc4"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled-create.pw.toml"
 hash = "f7758221468760a7d22b31f97e822f5a66fa1fa21d2c8b4b3bb21ca01faff3cd"
 metafile = true
@@ -736,6 +801,11 @@ hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
+file = "mods/some-assembly-required.pw.toml"
+hash = "04f06b630fb9479786c6b86696af543d7108b3dba50f651437c865d02e773a0f"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-backpacks-create-integration.pw.toml"
 hash = "62763719713397981d04896274e48579e8d425d23bf2f1999184072aea53e193"
 metafile = true
@@ -798,6 +868,16 @@ metafile = true
 [[files]]
 file = "mods/the-aethers-delight.pw.toml"
 hash = "055283aa7790b335df36917fd72eb9f35f4d5cbe3a1e66d53efba4fe79ec1266"
+metafile = true
+
+[[files]]
+file = "mods/throwing-disc-backport.pw.toml"
+hash = "01574a5f33ef4df13d2a8f5e09bca6646a8cd35af5c93b42258ba232cc867936"
+metafile = true
+
+[[files]]
+file = "mods/trailtales-delight.pw.toml"
+hash = "d7e263535cc736e7f2b1efddaa3d50dd48230a9dca28a539a6ef1417c76bb0ba"
 metafile = true
 
 [[files]]
