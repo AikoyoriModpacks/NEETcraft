@@ -21,11 +21,6 @@ hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
 
 [[files]]
-file = "mods/aeronautics-joy-of-creation.pw.toml"
-hash = "89d53fff09bae84652cd165471afaaa8b1b4eeb63462439f48e7878f5d67648b"
-metafile = true
-
-[[files]]
 file = "mods/aether-treasure-reforging.pw.toml"
 hash = "c7c9a31368adc4c4d6abfc647f07c1eb70fb6c2be31959b5ca88c109f891860b"
 metafile = true
