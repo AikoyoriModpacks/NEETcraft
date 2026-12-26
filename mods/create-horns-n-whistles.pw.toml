@@ -1,0 +1,13 @@
+name = "Create: Horns n' Whistles"
+filename = "horns-and-whistles-0.3.0-beta.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/awsrsQfj/versions/mgeEUQQT/horns-and-whistles-0.3.0-beta.3%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "e808a21a36029a5c3cd79cf9ec4fc60fb9c01b5b06d9459f63daff857f25a37d5d6d40e837470554b182209246d219814381b75176733089abb9f5803390e681"
+
+[update]
+[update.modrinth]
+mod-id = "awsrsQfj"
+version = "mgeEUQQT"

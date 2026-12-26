@@ -1,0 +1,13 @@
+name = "Immersive Paintings: Enhanced"
+filename = "immersive_paintings_enhanced_neoforge-0.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5zw4XhLM/versions/qOVF8EJS/immersive_paintings_enhanced_neoforge-0.2.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "27b3de9d487c632b1dde3709031e075a6547a552a0bab88d94b65e8c6d04dd0d6db7c3066d98173078c43c24fa40b83a7f4cc59b990f59fa7ef0e84ea073e4eb"
+
+[update]
+[update.modrinth]
+mod-id = "5zw4XhLM"
+version = "qOVF8EJS"

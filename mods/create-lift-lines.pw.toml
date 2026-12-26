@@ -1,0 +1,13 @@
+name = "Create: Lift Lines"
+filename = "liftlines-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/J60MVejU/versions/zGXE43my/liftlines-1.0.0.jar"
+hash-format = "sha512"
+hash = "16a182301afdc6331006188dee30bb42d687a647ef59d0839d585718d1f0a12af8b08fff8b1c6c29f2273407ea14952c9fa746ecaa0d05097e0c8db9e6f1024f"
+
+[update]
+[update.modrinth]
+mod-id = "J60MVejU"
+version = "zGXE43my"
