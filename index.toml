@@ -71,6 +71,11 @@ hash = "cc2e6dda94a7a6f5487843cafe569d8044bf9482cbf03f062cf4595f1fb05281"
 metafile = true
 
 [[files]]
+file = "mods/bits-n-tracks-ce.pw.toml"
+hash = "119c8c1e38cdc052fbfb2e209f6d6c401f7814549cfb478250bd1727f2824d40"
+metafile = true
+
+[[files]]
 file = "mods/butchercraft.pw.toml"
 hash = "949dec8eacc2ee6bcd9f00cc2cfbfe79c2042168a4f6f94aa657b06f247b2dc8"
 metafile = true
@@ -563,6 +568,11 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
+
+[[files]]
+file = "mods/gears-n-kinetics.pw.toml"
+hash = "ca9a6e860a062bf02cdc222775e8adaa2c0d9a38891464eeb55a12eecef69ce4"
 metafile = true
 
 [[files]]
