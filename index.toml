@@ -426,6 +426,11 @@ hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
 metafile = true
 
 [[files]]
+file = "mods/disable-enderman-picking-up-blocks.pw.toml"
+hash = "0304d6b05bd45e05e067d8c42cf4d198f7cb0a52703b81df3e7e1f1dd08a3d41"
+metafile = true
+
+[[files]]
 file = "mods/disconnect-packet-fix.pw.toml"
 hash = "a1a3d0ee9d63e183124e37abb009ad398064ff8268a68b40f836579774893f89"
 metafile = true
@@ -963,6 +968,11 @@ metafile = true
 [[files]]
 file = "mods/throwing-disc-backport.pw.toml"
 hash = "01574a5f33ef4df13d2a8f5e09bca6646a8cd35af5c93b42258ba232cc867936"
+metafile = true
+
+[[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
 metafile = true
 
 [[files]]
