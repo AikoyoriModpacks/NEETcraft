@@ -266,6 +266,11 @@ hash = "2e6b4b91ba3df20af4e4ff370a1ee2cd97211b066cd09c2c9f801ec96d592b63"
 metafile = true
 
 [[files]]
+file = "mods/create-factory-controller.pw.toml"
+hash = "92aade8321c4ae83cc443d2e365f747fa4ff491c276f23527f3718c6f3ba9e0a"
+metafile = true
+
+[[files]]
 file = "mods/create-horns-n-whistles.pw.toml"
 hash = "abe21b98001ee8ef0d6c7423d3d02e486d9a25f75102995407c29bce7944fe29"
 metafile = true
